@@ -1,0 +1,392 @@
+[
+  {
+    "timestamp": "2026-06-05T12:37:30.857816+1000",
+    "flow_id": 707435713714099,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 39032,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/search?q=<script>alert(1)</script>",
+      "http_user_agent": "Kali-Attacker-XSS-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 420,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:37:30.841651+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:37:42.881157+1000",
+    "flow_id": 394551641909824,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 53484,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/search?q=<script>alert(1)</script>",
+      "http_user_agent": "Kali-Attacker-XSS-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 420,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:37:42.862784+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:37:54.902843+1000",
+    "flow_id": 1398717144009695,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 60016,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/search?q=<script>alert(1)</script>",
+      "http_user_agent": "Kali-Attacker-XSS-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 3,
+      "bytes_toserver": 420,
+      "bytes_toclient": 391,
+      "start": "2026-06-05T12:37:54.887775+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:38:06.929957+1000",
+    "flow_id": 1469785968665332,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 59742,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/search?q=<script>alert(1)</script>",
+      "http_user_agent": "Kali-Attacker-XSS-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 420,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:38:06.910068+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:38:18.950893+1000",
+    "flow_id": 709604675306268,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 59672,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/search?q=<script>alert(1)</script>",
+      "http_user_agent": "Kali-Attacker-XSS-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 3,
+      "bytes_toserver": 420,
+      "bytes_toclient": 391,
+      "start": "2026-06-05T12:38:18.934684+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:38:30.976224+1000",
+    "flow_id": 582615378073846,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 40468,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/search?q=<script>alert(1)</script>",
+      "http_user_agent": "Kali-Attacker-XSS-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 420,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:38:30.956662+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:38:42.993441+1000",
+    "flow_id": 1982456889800063,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 45228,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/search?q=<script>alert(1)</script>",
+      "http_user_agent": "Kali-Attacker-XSS-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 3,
+      "bytes_toserver": 420,
+      "bytes_toclient": 391,
+      "start": "2026-06-05T12:38:42.980351+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:38:55.024664+1000",
+    "flow_id": 561943702027450,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 37976,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/search?q=<script>alert(1)</script>",
+      "http_user_agent": "Kali-Attacker-XSS-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 420,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:38:54.998586+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:39:07.045264+1000",
+    "flow_id": 1531244807154515,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 43894,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/search?q=<script>alert(1)</script>",
+      "http_user_agent": "Kali-Attacker-XSS-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 420,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:39:07.027475+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:39:19.066617+1000",
+    "flow_id": 1138324019855584,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 52674,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/search?q=<script>alert(1)</script>",
+      "http_user_agent": "Kali-Attacker-XSS-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 420,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:39:19.049376+1000"
+    }
+  }
+]

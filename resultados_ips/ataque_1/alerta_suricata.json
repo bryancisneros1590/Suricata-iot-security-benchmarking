@@ -1,0 +1,262 @@
+[
+  {
+    "timestamp": "2026-06-03T18:21:40.960331+1000",
+    "flow_id": 394247464593227,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 47894,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000001,
+      "rev": 1,
+      "signature": "EXP01 IPS IP-Based Forced Mitigation",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 60,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T18:21:40.960331+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T18:22:00.579210+1000",
+    "flow_id": 33783745664650,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 34884,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000001,
+      "rev": 1,
+      "signature": "EXP01 IPS IP-Based Forced Mitigation",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 60,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T18:22:00.579210+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T18:22:20.137851+1000",
+    "flow_id": 1325366312180347,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 50608,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000001,
+      "rev": 1,
+      "signature": "EXP01 IPS IP-Based Forced Mitigation",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 60,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T18:22:20.137851+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T18:22:39.689011+1000",
+    "flow_id": 993635924411251,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 46522,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000001,
+      "rev": 1,
+      "signature": "EXP01 IPS IP-Based Forced Mitigation",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 60,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T18:22:39.689011+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T18:22:59.245969+1000",
+    "flow_id": 696922405060817,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 41576,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000001,
+      "rev": 1,
+      "signature": "EXP01 IPS IP-Based Forced Mitigation",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 60,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T18:22:59.245969+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T18:23:18.803247+1000",
+    "flow_id": 609416742584751,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 43504,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000001,
+      "rev": 1,
+      "signature": "EXP01 IPS IP-Based Forced Mitigation",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 60,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T18:23:18.803247+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T18:23:38.356461+1000",
+    "flow_id": 623117689581677,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 35572,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000001,
+      "rev": 1,
+      "signature": "EXP01 IPS IP-Based Forced Mitigation",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 60,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T18:23:38.356461+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T18:23:57.905831+1000",
+    "flow_id": 382608112210535,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 60396,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000001,
+      "rev": 1,
+      "signature": "EXP01 IPS IP-Based Forced Mitigation",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 60,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T18:23:57.905831+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T18:24:17.458714+1000",
+    "flow_id": 1237834886414298,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 50774,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000001,
+      "rev": 1,
+      "signature": "EXP01 IPS IP-Based Forced Mitigation",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 60,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T18:24:17.458714+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T18:24:37.004017+1000",
+    "flow_id": 410357898481585,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 36992,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000001,
+      "rev": 1,
+      "signature": "EXP01 IPS IP-Based Forced Mitigation",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 60,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T18:24:37.004017+1000"
+    }
+  }
+]

@@ -1,0 +1,262 @@
+[
+  {
+    "timestamp": "2026-06-03T10:31:26.812600+1000",
+    "flow_id": 942423028950584,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 53188,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 189,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:31:26.812600+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:31:40.815914+1000",
+    "flow_id": 1669045597005593,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 42490,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 0,
+      "bytes_toserver": 293,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:31:40.812825+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:31:54.827849+1000",
+    "flow_id": 2114914742870472,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 52448,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 189,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:31:54.827848+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:32:08.840783+1000",
+    "flow_id": 1377086606986640,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 41244,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 0,
+      "bytes_toserver": 293,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:32:08.839056+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:32:22.856203+1000",
+    "flow_id": 1908462109197006,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 48184,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 5,
+      "pkts_toclient": 0,
+      "bytes_toserver": 345,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:32:22.852686+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:32:36.868552+1000",
+    "flow_id": 1748154603289639,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 34488,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 3,
+      "pkts_toclient": 0,
+      "bytes_toserver": 241,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:32:36.867367+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:32:50.876914+1000",
+    "flow_id": 572501796216192,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 47168,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 3,
+      "pkts_toclient": 0,
+      "bytes_toserver": 241,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:32:50.875904+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:33:04.890035+1000",
+    "flow_id": 1982032754281068,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 41198,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 3,
+      "pkts_toclient": 0,
+      "bytes_toserver": 241,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:33:04.887404+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:33:18.902899+1000",
+    "flow_id": 1564441674956088,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 58380,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 3,
+      "pkts_toclient": 0,
+      "bytes_toserver": 241,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:33:18.900408+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:33:32.916372+1000",
+    "flow_id": 816402254329495,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 49862,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 3,
+      "pkts_toclient": 0,
+      "bytes_toserver": 241,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:33:32.915095+1000"
+    }
+  }
+]

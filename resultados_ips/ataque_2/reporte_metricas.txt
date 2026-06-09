@@ -1,0 +1,31 @@
+============================================================
+REPORTE ESTADISTICO IPS MULTI-PRUEBA (10 RUNS) - ATAQUE_2
+============================================================
+Identificador de Firma (SID): 1000002
+Attack-Level Detection Rate:  100.0% (10/10 Mitigados)
+
+METRICAS ACADEMICAS AGREGADAS (Respuesta al Review):
+-> Promedio de Reaccion (Media TTFA): 0.0033 segundos (3.27 ms)
+-> Varianza del TTFA:                  0.000000 segundos^2
+-> Desviacion Estandar (Jitter):       0.57 ms
+-> Peak CPU Utilized:                  67.70%
+-> Average CPU Load:                   67.61%
+-> Fixed Memory RAM Allocation:        71.74 MB
+-> False Positive Rate (FPR):          0.00% (Trafico Benigno Afectado: 0/113)
+============================================================
+
+DETALLE ITERACION POR ITERACION IPS:
+Run  Timestamp Kali           Timestamp Suricata       TTFA (ms)   BOT (ms)    RLBR      Application-Layer State       
+------------------------------------------------------------------------------------------------------------------------
+1    2026-06-01 16:48:00.966  2026-06-01 16:48:00      3.4 ms    3.4 ms      100.0%    Broker Silence Validated (Mitigated)
+2    2026-06-01 16:48:13.086  2026-06-01 16:48:13      2.9 ms    2.9 ms      100.0%    Broker Silence Validated (Mitigated)
+3    2026-06-01 16:48:25.202  2026-06-01 16:48:25      3.1 ms    3.1 ms      100.0%    Broker Silence Validated (Mitigated)
+4    2026-06-01 16:48:37.321  2026-06-01 16:48:37      2.8 ms    2.8 ms      100.0%    Broker Silence Validated (Mitigated)
+5    2026-06-01 16:48:49.436  2026-06-01 16:48:49      2.9 ms    2.9 ms      100.0%    Broker Silence Validated (Mitigated)
+6    2026-06-01 16:49:01.554  2026-06-01 16:49:01      2.8 ms    2.8 ms      100.0%    Broker Silence Validated (Mitigated)
+7    2026-06-01 16:49:13.670  2026-06-01 16:49:13      3.8 ms    3.8 ms      100.0%    Broker Silence Validated (Mitigated)
+8    2026-06-01 16:49:25.785  2026-06-01 16:49:25      4.7 ms    4.7 ms      100.0%    Broker Silence Validated (Mitigated)
+9    2026-06-01 16:49:37.903  2026-06-01 16:49:37      2.9 ms    2.9 ms      100.0%    Broker Silence Validated (Mitigated)
+10   2026-06-01 16:49:50.018  2026-06-01 16:49:50      3.3 ms    3.3 ms      100.0%    Broker Silence Validated (Mitigated)
+============================================================
+Criterio de Exito por Aplicacion: Validado dinamicamente contra la respuesta del Host.

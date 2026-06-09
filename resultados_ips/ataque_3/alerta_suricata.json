@@ -1,0 +1,262 @@
+[
+  {
+    "timestamp": "2026-06-03T11:23:08.504098+1000",
+    "flow_id": 1756991697234334,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 33262,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 3,
+      "pkts_toclient": 0,
+      "bytes_toserver": 1584,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:23:08.502174+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:23:22.514910+1000",
+    "flow_id": 756298677934941,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 48864,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 1532,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:23:22.514909+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:23:36.524437+1000",
+    "flow_id": 967091378779384,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 54800,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 5,
+      "pkts_toclient": 0,
+      "bytes_toserver": 1688,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:23:36.521464+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:23:50.532070+1000",
+    "flow_id": 1426511146391290,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 55160,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 1532,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:23:50.530170+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:24:04.536009+1000",
+    "flow_id": 720697696725021,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 38040,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 1532,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:24:04.534557+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:24:18.619025+1000",
+    "flow_id": 1754075419007573,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 36350,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 1532,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:24:18.612949+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:24:32.624696+1000",
+    "flow_id": 1735924888142929,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 57722,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 1532,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:24:32.623697+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:24:46.665255+1000",
+    "flow_id": 1426511146391290,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 55160,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 275822,
+      "pkts_toclient": 0,
+      "bytes_toserver": 14357024,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:23:50.530170+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:25:00.638704+1000",
+    "flow_id": 1696076183417555,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 41524,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 3,
+      "pkts_toclient": 0,
+      "bytes_toserver": 1584,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:25:00.635603+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:25:14.643220+1000",
+    "flow_id": 655929594528895,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 44778,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 3,
+      "pkts_toclient": 0,
+      "bytes_toserver": 1584,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:25:14.640127+1000"
+    }
+  }
+]

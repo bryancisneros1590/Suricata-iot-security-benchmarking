@@ -1,0 +1,31 @@
+============================================================
+REPORTE ESTADISTICO IPS MULTI-PRUEBA (10 RUNS) - ATAQUE_7
+============================================================
+Identificador de Firma (SID): 1000007
+Attack-Level Detection Rate:  100.0% (10/10 Mitigados)
+
+METRICAS ACADEMICAS AGREGADAS (Respuesta al Review):
+-> Promedio de Reaccion (Media TTFA): 0.0034 segundos (3.37 ms)
+-> Varianza del TTFA:                  0.000001 segundos^2
+-> Desviacion Estandar (Jitter):       0.83 ms
+-> Peak CPU Utilized:                  146.00%
+-> Average CPU Load:                   145.66%
+-> Fixed Memory RAM Allocation:        54.03 MB
+-> False Positive Rate (FPR):          0.00% (Trafico Benigno Afectado: 0/145)
+============================================================
+
+DETALLE ITERACION POR ITERACION IPS:
+Run  Timestamp Kali           Timestamp Suricata       TTFA (ms)   BOT (ms)    RLBR      Application-Layer State       
+------------------------------------------------------------------------------------------------------------------------
+1    2026-06-03 10:26:05.474  2026-06-03 10:26:05      3.2 ms    3.2 ms      100.0%    Host Silence Validated (Mitigated)
+2    2026-06-03 10:26:20.496  2026-06-03 10:26:20      5.4 ms    5.4 ms      100.0%    Host Silence Validated (Mitigated)
+3    2026-06-03 10:26:35.519  2026-06-03 10:26:35      3.0 ms    3.0 ms      100.0%    Host Silence Validated (Mitigated)
+4    2026-06-03 10:26:50.542  2026-06-03 10:26:50      2.3 ms    2.3 ms      100.0%    Host Silence Validated (Mitigated)
+5    2026-06-03 10:27:05.564  2026-06-03 10:27:05      2.8 ms    2.8 ms      100.0%    Host Silence Validated (Mitigated)
+6    2026-06-03 10:27:20.584  2026-06-03 10:27:20      3.0 ms    3.0 ms      100.0%    Host Silence Validated (Mitigated)
+7    2026-06-03 10:27:35.604  2026-06-03 10:27:35      3.3 ms    3.3 ms      100.0%    Host Silence Validated (Mitigated)
+8    2026-06-03 10:27:50.624  2026-06-03 10:27:50      3.0 ms    3.0 ms      100.0%    Host Silence Validated (Mitigated)
+9    2026-06-03 10:28:05.636  2026-06-03 10:28:05      3.5 ms    3.5 ms      100.0%    Host Silence Validated (Mitigated)
+10   2026-06-03 10:28:20.648  2026-06-03 10:28:20      4.2 ms    4.2 ms      100.0%    Host Silence Validated (Mitigated)
+============================================================
+Criterio de Exito por Aplicacion: Validado dinamicamente contra la respuesta del Host.

@@ -1,0 +1,31 @@
+============================================================
+REPORTE ESTADISTICO IDS MULTI-PRUEBA (10 RUNS) - ATAQUE_8
+============================================================
+Identificador de Firma (SID): 1000008
+Attack-Level Detection Rate (TPR): 100.00% (10/10 Detecciones Exitosas)
+
+METRICAS ACADEMICAS AGREGADAS (Respuesta al Review):
+-> Promedio de Deteccion (Media TTD): 0.1451 segundos (145.10 ms)
+-> Varianza del TTD:                   0.000366 segundos^2
+-> Desviacion Estandar (Jitter):       19.12 ms
+-> Peak CPU Utilized:                  62.10%
+-> Average CPU Load:                   60.28%
+-> Fixed Memory RAM Allocation:        65.75 MB
+-> False Positive Rate (FPR):          0.00% (Trafico Benigno Afectado: 0/125)
+============================================================
+
+DETALLE ITERACION POR ITERACION IDS Pasivo:
+Run  Timestamp Kali           Timestamp Suricata       TTD (ms)    BOT (ms)    Estado            Carga util de Origen          
+-----------------------------------------------------------------------------------------------------------------------------
+1    2026-06-05 12:47:02.744  2026-06-05 12:47:02.888920144.9 ms    144.9 ms    DETECTED          Traffic Injected Successfully 
+2    2026-06-05 12:47:15.463  2026-06-05 12:47:15.638852175.9 ms    175.9 ms    DETECTED          Traffic Injected Successfully 
+3    2026-06-05 12:47:28.158  2026-06-05 12:47:28.282879124.9 ms    124.9 ms    DETECTED          Traffic Injected Successfully 
+4    2026-06-05 12:47:40.767  2026-06-05 12:47:40.907093140.1 ms    140.1 ms    DETECTED          Traffic Injected Successfully 
+5    2026-06-05 12:47:53.416  2026-06-05 12:47:53.570172154.2 ms    154.2 ms    DETECTED          Traffic Injected Successfully 
+6    2026-06-05 12:48:06.163  2026-06-05 12:48:06.346133183.1 ms    183.1 ms    DETECTED          Traffic Injected Successfully 
+7    2026-06-05 12:48:18.871  2026-06-05 12:48:19.005946134.9 ms    134.9 ms    DETECTED          Traffic Injected Successfully 
+8    2026-06-05 12:48:31.597  2026-06-05 12:48:31.728173131.2 ms    131.2 ms    DETECTED          Traffic Injected Successfully 
+9    2026-06-05 12:48:44.227  2026-06-05 12:48:44.362746135.7 ms    135.7 ms    DETECTED          Traffic Injected Successfully 
+10   2026-06-05 12:48:56.841  2026-06-05 12:48:56.967071126.1 ms    126.1 ms    DETECTED          Traffic Injected Successfully 
+============================================================
+Criterio de Exito: Analizado dinamicamente contra firmas de inspeccion pasiva local.rules.

@@ -1,0 +1,272 @@
+[
+  {
+    "timestamp": "2026-06-05T12:47:02.888920+1000",
+    "flow_id": 2071085720178776,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 44430,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 21,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000008,
+      "rev": 2,
+      "signature": "EXP08 Network Fast Port Scan (SYN)",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 74,
+      "bytes_toclient": 0,
+      "start": "2026-06-05T12:47:02.888920+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:47:15.638852+1000",
+    "flow_id": 1511754277568388,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 55948,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 21,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000008,
+      "rev": 2,
+      "signature": "EXP08 Network Fast Port Scan (SYN)",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 74,
+      "bytes_toclient": 0,
+      "start": "2026-06-05T12:47:15.638852+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:47:28.282879+1000",
+    "flow_id": 715866773672191,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 57372,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 21,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000008,
+      "rev": 2,
+      "signature": "EXP08 Network Fast Port Scan (SYN)",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 74,
+      "bytes_toclient": 0,
+      "start": "2026-06-05T12:47:28.282879+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:47:40.907093+1000",
+    "flow_id": 1368252979402581,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 49896,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 21,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000008,
+      "rev": 2,
+      "signature": "EXP08 Network Fast Port Scan (SYN)",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 74,
+      "bytes_toclient": 0,
+      "start": "2026-06-05T12:47:40.907093+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:47:53.570172+1000",
+    "flow_id": 770071410094908,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 60206,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 21,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000008,
+      "rev": 2,
+      "signature": "EXP08 Network Fast Port Scan (SYN)",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 74,
+      "bytes_toclient": 0,
+      "start": "2026-06-05T12:47:53.570172+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:48:06.346133+1000",
+    "flow_id": 1834954864871445,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 35358,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 21,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000008,
+      "rev": 2,
+      "signature": "EXP08 Network Fast Port Scan (SYN)",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 74,
+      "bytes_toclient": 0,
+      "start": "2026-06-05T12:48:06.346133+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:48:19.005946+1000",
+    "flow_id": 1273521035745082,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 51114,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 21,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000008,
+      "rev": 2,
+      "signature": "EXP08 Network Fast Port Scan (SYN)",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 74,
+      "bytes_toclient": 0,
+      "start": "2026-06-05T12:48:19.005946+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:48:31.728173+1000",
+    "flow_id": 622994552462445,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 51810,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 21,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000008,
+      "rev": 2,
+      "signature": "EXP08 Network Fast Port Scan (SYN)",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 74,
+      "bytes_toclient": 0,
+      "start": "2026-06-05T12:48:31.728173+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:48:44.362746+1000",
+    "flow_id": 38881148569850,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 33448,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 21,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000008,
+      "rev": 2,
+      "signature": "EXP08 Network Fast Port Scan (SYN)",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 74,
+      "bytes_toclient": 0,
+      "start": "2026-06-05T12:48:44.362746+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:48:56.967071+1000",
+    "flow_id": 335263957565855,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 50540,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 21,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000008,
+      "rev": 2,
+      "signature": "EXP08 Network Fast Port Scan (SYN)",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 1,
+      "pkts_toclient": 0,
+      "bytes_toserver": 74,
+      "bytes_toclient": 0,
+      "start": "2026-06-05T12:48:56.967071+1000"
+    }
+  }
+]

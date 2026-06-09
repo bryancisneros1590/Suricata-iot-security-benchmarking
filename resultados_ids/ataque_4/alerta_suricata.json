@@ -1,0 +1,392 @@
+[
+  {
+    "timestamp": "2026-06-05T12:27:15.306951+1000",
+    "flow_id": 1832727842349636,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 53150,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/status?file=../../../../etc/passwd",
+      "http_user_agent": "Kali-Attacker-Exploit-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 425,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:27:15.287300+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:27:27.330750+1000",
+    "flow_id": 1298629332551724,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 53290,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/status?file=../../../../etc/passwd",
+      "http_user_agent": "Kali-Attacker-Exploit-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 425,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:27:27.313388+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:27:39.374226+1000",
+    "flow_id": 406970500328559,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 44136,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/status?file=../../../../etc/passwd",
+      "http_user_agent": "Kali-Attacker-Exploit-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 425,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:27:39.339055+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:27:51.389534+1000",
+    "flow_id": 1510912387691020,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 57806,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/status?file=../../../../etc/passwd",
+      "http_user_agent": "Kali-Attacker-Exploit-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 425,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:27:51.373260+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:28:03.413937+1000",
+    "flow_id": 2009951081006688,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 59044,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/status?file=../../../../etc/passwd",
+      "http_user_agent": "Kali-Attacker-Exploit-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 425,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:28:03.394848+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:28:15.434728+1000",
+    "flow_id": 1093851737448749,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 40734,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/status?file=../../../../etc/passwd",
+      "http_user_agent": "Kali-Attacker-Exploit-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 425,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:28:15.418093+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:28:27.458761+1000",
+    "flow_id": 1464573987899071,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 56148,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/status?file=../../../../etc/passwd",
+      "http_user_agent": "Kali-Attacker-Exploit-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 3,
+      "bytes_toserver": 425,
+      "bytes_toclient": 391,
+      "start": "2026-06-05T12:28:27.444095+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:28:39.502971+1000",
+    "flow_id": 1853107467659255,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 56916,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/status?file=../../../../etc/passwd",
+      "http_user_agent": "Kali-Attacker-Exploit-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 3,
+      "bytes_toserver": 425,
+      "bytes_toclient": 391,
+      "start": "2026-06-05T12:28:39.468983+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:28:51.516333+1000",
+    "flow_id": 1368837020945685,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 47312,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/status?file=../../../../etc/passwd",
+      "http_user_agent": "Kali-Attacker-Exploit-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 425,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:28:51.494869+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:29:03.542688+1000",
+    "flow_id": 1500918003529271,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 57860,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/status?file=../../../../etc/passwd",
+      "http_user_agent": "Kali-Attacker-Exploit-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 425,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:29:03.521783+1000"
+    }
+  }
+]

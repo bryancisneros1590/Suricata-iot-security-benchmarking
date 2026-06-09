@@ -1,0 +1,30 @@
+============================================================
+REPORTE ESTADISTICO TRADITIONAL FIREWALL (10 RUNS) - FW_ATAQUE_8
+============================================================
+Attack-Level Detection Rate (ALDR):  100.0%
+
+METRICAS ACADEMICAS AGREGADAS (Respuesta al Review):
+-> Request-Level Blocking Ratio (RLBR): 97.00%
+-> Packet Processing Forwarding Delay: 0.0004 segundos (0.40 ms)
+-> Peak CPU Utilized (Global Burst):   26.00%
+-> Peak Kernel-Space Overhead (CPU-Sys): 13.00%
+-> Peak Storage Writing Stalls (CPU-Wa): 3.00%
+-> Average Active CPU Load (Burst Window): 2.04%
+-> Fixed Memory RAM Allocation:        217.94 MB
+-> False Positive Rate (FPR):          0.00% (Trafico Benigno Afectado: 0/180)
+============================================================
+
+DETALLE ITERACION POR ITERACION FIREWALL TRADICIONAL:
+Run  Timestamp Kali           Firewall Perimeter Status     BOT (ms)    RLBR      Application-Layer State       
+------------------------------------------------------------------------------------------------------------------------
+1    2026-06-04 10:35:14.765  DETECTED (LOG L3/L4)          0.4 ms      97.0%     Host Ports Obscured (Mitigated)
+2    2026-06-04 10:35:28.025  DETECTED (LOG L3/L4)          0.4 ms      97.0%     Host Ports Obscured (Mitigated)
+3    2026-06-04 10:35:41.249  DETECTED (LOG L3/L4)          0.4 ms      97.0%     Host Ports Obscured (Mitigated)
+4    2026-06-04 10:35:54.465  DETECTED (LOG L3/L4)          0.4 ms      97.0%     Host Ports Obscured (Mitigated)
+5    2026-06-04 10:36:07.683  DETECTED (LOG L3/L4)          0.4 ms      97.0%     Host Ports Obscured (Mitigated)
+6    2026-06-04 10:36:20.889  DETECTED (LOG L3/L4)          0.4 ms      97.0%     Host Ports Obscured (Mitigated)
+7    2026-06-04 10:36:34.094  DETECTED (LOG L3/L4)          0.4 ms      97.0%     Host Ports Obscured (Mitigated)
+8    2026-06-04 10:36:47.306  DETECTED (LOG L3/L4)          0.4 ms      97.0%     Host Ports Obscured (Mitigated)
+9    2026-06-04 10:37:00.528  DETECTED (LOG L3/L4)          0.4 ms      97.0%     Host Ports Obscured (Mitigated)
+10   2026-06-04 10:37:13.742  DETECTED (LOG L3/L4)          0.4 ms      97.0%     Host Ports Obscured (Mitigated)
+============================================================

@@ -1,0 +1,262 @@
+[
+  {
+    "timestamp": "2026-06-03T11:15:00.020506+1000",
+    "flow_id": 936605667051779,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 60618,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 35,
+      "pkts_toclient": 0,
+      "bytes_toserver": 1973,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:15:00.018691+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:15:14.036415+1000",
+    "flow_id": 1878062499267611,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 35960,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 22,
+      "pkts_toclient": 0,
+      "bytes_toserver": 1297,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:15:14.033819+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:15:28.047722+1000",
+    "flow_id": 1530668365425207,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 48314,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 18,
+      "pkts_toclient": 0,
+      "bytes_toserver": 1089,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:15:28.043575+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:15:42.058738+1000",
+    "flow_id": 724477235092949,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 42662,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 7,
+      "pkts_toclient": 0,
+      "bytes_toserver": 517,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:15:42.056789+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:15:56.071738+1000",
+    "flow_id": 1261970918215883,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 36548,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 9,
+      "pkts_toclient": 0,
+      "bytes_toserver": 621,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:15:56.069835+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:16:10.083424+1000",
+    "flow_id": 1635508519844819,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 35200,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 11,
+      "pkts_toclient": 0,
+      "bytes_toserver": 725,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:16:10.080851+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:16:24.095675+1000",
+    "flow_id": 1152032642201019,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 59300,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 257,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:16:24.095675+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:16:38.107792+1000",
+    "flow_id": 952170634978576,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 37610,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 257,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:16:38.107792+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:16:52.119377+1000",
+    "flow_id": 918575401718352,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 41568,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 257,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:16:52.119376+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T11:17:06.128821+1000",
+    "flow_id": 705484895219896,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 53942,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000004,
+      "rev": 4,
+      "signature": "EXP04 HTTP Command/Path Injection Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 6,
+      "pkts_toclient": 0,
+      "bytes_toserver": 465,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T11:17:06.127160+1000"
+    }
+  }
+]

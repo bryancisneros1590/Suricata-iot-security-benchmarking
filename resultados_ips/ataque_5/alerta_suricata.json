@@ -1,0 +1,262 @@
+[
+  {
+    "timestamp": "2026-06-03T10:18:18.947641+1000",
+    "flow_id": 362568032613817,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 36008,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 253,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:18:18.947641+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:18:32.964645+1000",
+    "flow_id": 1910867236534309,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 48346,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 253,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:18:32.964645+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:18:46.983312+1000",
+    "flow_id": 1242082847359247,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 49286,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 253,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:18:46.983311+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:19:00.996341+1000",
+    "flow_id": 2120661358359540,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 33080,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 253,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:19:00.996340+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:19:15.014612+1000",
+    "flow_id": 1426429288069395,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 55328,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 253,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:19:15.014611+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:19:29.030359+1000",
+    "flow_id": 1985878844077718,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 42834,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 253,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:19:29.030358+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:19:43.043603+1000",
+    "flow_id": 556232408540331,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 40830,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 6,
+      "pkts_toclient": 0,
+      "bytes_toserver": 461,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:19:43.042155+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:19:57.064745+1000",
+    "flow_id": 1172706245341346,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 60660,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 8,
+      "pkts_toclient": 0,
+      "bytes_toserver": 565,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:19:57.061602+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:20:11.078477+1000",
+    "flow_id": 206104528890691,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 38010,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 6,
+      "pkts_toclient": 0,
+      "bytes_toserver": 461,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:20:11.076611+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:20:25.093980+1000",
+    "flow_id": 1514643625963291,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 34390,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 253,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:20:25.093979+1000"
+    }
+  }
+]

@@ -1,0 +1,272 @@
+[
+  {
+    "timestamp": "2026-06-06T07:05:00.494484+1000",
+    "flow_id": 256056185607672,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 45812,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000002,
+      "rev": 3,
+      "signature": "EXP02 MQTT Large Publish Payload Detection",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 3,
+      "pkts_toclient": 1,
+      "bytes_toserver": 1286,
+      "bytes_toclient": 74,
+      "start": "2026-06-06T07:05:00.480760+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-06T07:05:12.616077+1000",
+    "flow_id": 2166272956049279,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 39614,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000002,
+      "rev": 3,
+      "signature": "EXP02 MQTT Large Publish Payload Detection",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 3,
+      "pkts_toclient": 1,
+      "bytes_toserver": 1286,
+      "bytes_toclient": 74,
+      "start": "2026-06-06T07:05:12.599935+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-06T07:05:24.731289+1000",
+    "flow_id": 777720767447732,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 36766,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000002,
+      "rev": 3,
+      "signature": "EXP02 MQTT Large Publish Payload Detection",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 3,
+      "pkts_toclient": 1,
+      "bytes_toserver": 1286,
+      "bytes_toclient": 74,
+      "start": "2026-06-06T07:05:24.721588+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-06T07:05:36.842858+1000",
+    "flow_id": 2031185498783972,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 60440,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000002,
+      "rev": 3,
+      "signature": "EXP02 MQTT Large Publish Payload Detection",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 3,
+      "pkts_toclient": 1,
+      "bytes_toserver": 1286,
+      "bytes_toclient": 74,
+      "start": "2026-06-06T07:05:36.835812+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-06T07:05:48.956291+1000",
+    "flow_id": 34459498608894,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 42888,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000002,
+      "rev": 3,
+      "signature": "EXP02 MQTT Large Publish Payload Detection",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 3,
+      "pkts_toclient": 1,
+      "bytes_toserver": 1286,
+      "bytes_toclient": 74,
+      "start": "2026-06-06T07:05:48.948478+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-06T07:06:01.068156+1000",
+    "flow_id": 1253291761201257,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 39146,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000002,
+      "rev": 3,
+      "signature": "EXP02 MQTT Large Publish Payload Detection",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 3,
+      "pkts_toclient": 1,
+      "bytes_toserver": 1286,
+      "bytes_toclient": 74,
+      "start": "2026-06-06T07:06:01.061545+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-06T07:06:13.182946+1000",
+    "flow_id": 1090961325533113,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 58052,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000002,
+      "rev": 3,
+      "signature": "EXP02 MQTT Large Publish Payload Detection",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 3,
+      "pkts_toclient": 1,
+      "bytes_toserver": 1286,
+      "bytes_toclient": 74,
+      "start": "2026-06-06T07:06:13.174009+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-06T07:06:25.295764+1000",
+    "flow_id": 222744424833877,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 56040,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000002,
+      "rev": 3,
+      "signature": "EXP02 MQTT Large Publish Payload Detection",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 3,
+      "pkts_toclient": 1,
+      "bytes_toserver": 1286,
+      "bytes_toclient": 74,
+      "start": "2026-06-06T07:06:25.287573+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-06T07:06:37.410269+1000",
+    "flow_id": 959990594348083,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 50090,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000002,
+      "rev": 3,
+      "signature": "EXP02 MQTT Large Publish Payload Detection",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 3,
+      "pkts_toclient": 1,
+      "bytes_toserver": 1286,
+      "bytes_toclient": 74,
+      "start": "2026-06-06T07:06:37.402483+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-06T07:06:49.528321+1000",
+    "flow_id": 706701341352888,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 46258,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 1883,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000002,
+      "rev": 3,
+      "signature": "EXP02 MQTT Large Publish Payload Detection",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 3,
+      "pkts_toclient": 1,
+      "bytes_toserver": 1286,
+      "bytes_toclient": 74,
+      "start": "2026-06-06T07:06:49.517048+1000"
+    }
+  }
+]

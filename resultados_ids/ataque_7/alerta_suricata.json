@@ -1,0 +1,502 @@
+[
+  {
+    "timestamp": "2026-06-05T12:42:30.729051+1000",
+    "flow_id": 1455434352742876,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 52894,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000007,
+      "rev": 4,
+      "signature": "EXP07 HTTP Large Request Body Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/submit-data",
+      "http_user_agent": "Kali-Attacker-LargeBody-Engine",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "/submit-data",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 5500,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 7,
+      "pkts_toclient": 7,
+      "bytes_toserver": 6137,
+      "bytes_toclient": 1165,
+      "start": "2026-06-05T12:42:30.709084+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:42:42.752888+1000",
+    "flow_id": 1877737012868535,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 33378,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000007,
+      "rev": 4,
+      "signature": "EXP07 HTTP Large Request Body Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/submit-data",
+      "http_user_agent": "Kali-Attacker-LargeBody-Engine",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "/submit-data",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 5500,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 7,
+      "pkts_toclient": 7,
+      "bytes_toserver": 6137,
+      "bytes_toclient": 1165,
+      "start": "2026-06-05T12:42:42.734647+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:42:54.816197+1000",
+    "flow_id": 1234299373133877,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 34732,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000007,
+      "rev": 4,
+      "signature": "EXP07 HTTP Large Request Body Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/submit-data",
+      "http_user_agent": "Kali-Attacker-LargeBody-Engine",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "/submit-data",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 5500,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 9,
+      "pkts_toclient": 5,
+      "bytes_toserver": 7592,
+      "bytes_toclient": 1021,
+      "start": "2026-06-05T12:42:54.761909+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:43:06.823119+1000",
+    "flow_id": 1314557280276926,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 44650,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000007,
+      "rev": 4,
+      "signature": "EXP07 HTTP Large Request Body Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/submit-data",
+      "http_user_agent": "Kali-Attacker-LargeBody-Engine",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "/submit-data",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 5500,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 7,
+      "pkts_toclient": 7,
+      "bytes_toserver": 6137,
+      "bytes_toclient": 1165,
+      "start": "2026-06-05T12:43:06.807358+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:43:18.836327+1000",
+    "flow_id": 1068640338614965,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 52512,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000007,
+      "rev": 4,
+      "signature": "EXP07 HTTP Large Request Body Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/submit-data",
+      "http_user_agent": "Kali-Attacker-LargeBody-Engine",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "/submit-data",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 5500,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 7,
+      "pkts_toclient": 6,
+      "bytes_toserver": 6137,
+      "bytes_toclient": 602,
+      "start": "2026-06-05T12:43:18.826037+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:43:30.876336+1000",
+    "flow_id": 356405912719225,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 55530,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000007,
+      "rev": 4,
+      "signature": "EXP07 HTTP Large Request Body Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/submit-data",
+      "http_user_agent": "Kali-Attacker-LargeBody-Engine",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "/submit-data",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 5500,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 8,
+      "pkts_toclient": 8,
+      "bytes_toserver": 7526,
+      "bytes_toclient": 1231,
+      "start": "2026-06-05T12:43:30.839545+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:43:42.910180+1000",
+    "flow_id": 1762846641651235,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 60666,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000007,
+      "rev": 4,
+      "signature": "EXP07 HTTP Large Request Body Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/submit-data",
+      "http_user_agent": "Kali-Attacker-LargeBody-Engine",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "/submit-data",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 5500,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 7,
+      "pkts_toclient": 7,
+      "bytes_toserver": 6137,
+      "bytes_toclient": 1165,
+      "start": "2026-06-05T12:43:42.884259+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:43:54.933993+1000",
+    "flow_id": 2120913770968213,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 46212,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000007,
+      "rev": 4,
+      "signature": "EXP07 HTTP Large Request Body Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/submit-data",
+      "http_user_agent": "Kali-Attacker-LargeBody-Engine",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "/submit-data",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 5500,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 7,
+      "pkts_toclient": 6,
+      "bytes_toserver": 6137,
+      "bytes_toclient": 602,
+      "start": "2026-06-05T12:43:54.914581+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:44:06.959344+1000",
+    "flow_id": 661595553681655,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 41666,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000007,
+      "rev": 4,
+      "signature": "EXP07 HTTP Large Request Body Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/submit-data",
+      "http_user_agent": "Kali-Attacker-LargeBody-Engine",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "/submit-data",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 5500,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 7,
+      "pkts_toclient": 7,
+      "bytes_toserver": 6137,
+      "bytes_toclient": 1165,
+      "start": "2026-06-05T12:44:06.938231+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:44:18.991565+1000",
+    "flow_id": 2062813602425334,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 51306,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000007,
+      "rev": 4,
+      "signature": "EXP07 HTTP Large Request Body Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/submit-data",
+      "http_user_agent": "Kali-Attacker-LargeBody-Engine",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "/submit-data",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 5500,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 7,
+      "pkts_toclient": 7,
+      "bytes_toserver": 6137,
+      "bytes_toclient": 1165,
+      "start": "2026-06-05T12:44:18.961014+1000"
+    }
+  }
+]

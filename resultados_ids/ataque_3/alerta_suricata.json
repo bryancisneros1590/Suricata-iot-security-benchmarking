@@ -1,0 +1,492 @@
+[
+  {
+    "timestamp": "2026-06-05T12:21:19.829901+1000",
+    "flow_id": 422651401042269,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 59112,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/firmware",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "update_compromised.bin",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 1024,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 1700,
+      "bytes_toclient": 967,
+      "start": "2026-06-05T12:21:19.817501+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:21:31.854981+1000",
+    "flow_id": 252319441338178,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 42676,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/firmware",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "update_compromised.bin",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 1024,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 1700,
+      "bytes_toclient": 967,
+      "start": "2026-06-05T12:21:31.835394+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:21:43.879355+1000",
+    "flow_id": 1862865606094616,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 60376,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/firmware",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "update_compromised.bin",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 1024,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 1700,
+      "bytes_toclient": 967,
+      "start": "2026-06-05T12:21:43.864024+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:21:55.905673+1000",
+    "flow_id": 1390404171958045,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 57890,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/firmware",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "update_compromised.bin",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 1024,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 3,
+      "bytes_toserver": 1700,
+      "bytes_toclient": 404,
+      "start": "2026-06-05T12:21:55.886557+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:22:07.930416+1000",
+    "flow_id": 1256783445225173,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 56308,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/firmware",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "update_compromised.bin",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 1024,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 1700,
+      "bytes_toclient": 967,
+      "start": "2026-06-05T12:22:07.913109+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:22:19.957157+1000",
+    "flow_id": 943682477579456,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 35554,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/firmware",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "update_compromised.bin",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 1024,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 1700,
+      "bytes_toclient": 967,
+      "start": "2026-06-05T12:22:19.941248+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:22:31.982903+1000",
+    "flow_id": 2184777703077162,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 43698,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/firmware",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "update_compromised.bin",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 1024,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 1700,
+      "bytes_toclient": 967,
+      "start": "2026-06-05T12:22:31.963882+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:22:44.012587+1000",
+    "flow_id": 1277403585520933,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 56056,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/firmware",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "update_compromised.bin",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 1024,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 1700,
+      "bytes_toclient": 967,
+      "start": "2026-06-05T12:22:43.992549+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:22:56.038629+1000",
+    "flow_id": 791511788706542,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 36776,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/firmware",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "update_compromised.bin",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 1024,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 1700,
+      "bytes_toclient": 967,
+      "start": "2026-06-05T12:22:56.023278+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:23:08.060943+1000",
+    "flow_id": 1301876310847756,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 45960,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000003,
+      "rev": 9,
+      "signature": "EXP03 HTTP Firmware Upload Mutation Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/firmware",
+      "http_content_type": "text/html",
+      "http_method": "POST",
+      "protocol": "HTTP/1.1",
+      "status": 501,
+      "length": 0
+    },
+    "files": [
+      {
+        "filename": "update_compromised.bin",
+        "sid": [],
+        "gaps": false,
+        "state": "CLOSED",
+        "stored": false,
+        "size": 1024,
+        "tx_id": 0
+      }
+    ],
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 1700,
+      "bytes_toclient": 967,
+      "start": "2026-06-05T12:23:08.045324+1000"
+    }
+  }
+]

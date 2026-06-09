@@ -1,0 +1,392 @@
+[
+  {
+    "timestamp": "2026-06-05T12:32:53.423760+1000",
+    "flow_id": 1823751382840080,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 34674,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/users?id=1'%20OR%201=1%20--",
+      "http_user_agent": "Kali-Attacker-SQLi-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 421,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:32:53.406288+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:33:05.449178+1000",
+    "flow_id": 347221084179247,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 43698,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/users?id=1'%20OR%201=1%20--",
+      "http_user_agent": "Kali-Attacker-SQLi-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 421,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:33:05.428847+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:33:17.469656+1000",
+    "flow_id": 158845966868517,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 45482,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/users?id=1'%20OR%201=1%20--",
+      "http_user_agent": "Kali-Attacker-SQLi-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 421,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:33:17.450597+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:33:29.517157+1000",
+    "flow_id": 2220870503839666,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 44092,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/users?id=1'%20OR%201=1%20--",
+      "http_user_agent": "Kali-Attacker-SQLi-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 421,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:33:29.473010+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:33:41.537987+1000",
+    "flow_id": 1713503870513535,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 56414,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/users?id=1'%20OR%201=1%20--",
+      "http_user_agent": "Kali-Attacker-SQLi-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 421,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:33:41.520575+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:33:53.565785+1000",
+    "flow_id": 902221056267624,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 52936,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/users?id=1'%20OR%201=1%20--",
+      "http_user_agent": "Kali-Attacker-SQLi-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 421,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:33:53.546152+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:34:05.592512+1000",
+    "flow_id": 553227046990490,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 57066,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/users?id=1'%20OR%201=1%20--",
+      "http_user_agent": "Kali-Attacker-SQLi-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 421,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:34:05.570010+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:34:17.613166+1000",
+    "flow_id": 1451214515014734,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 55772,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/users?id=1'%20OR%201=1%20--",
+      "http_user_agent": "Kali-Attacker-SQLi-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 421,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:34:17.592974+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:34:29.632142+1000",
+    "flow_id": 1566057646351483,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 34652,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/users?id=1'%20OR%201=1%20--",
+      "http_user_agent": "Kali-Attacker-SQLi-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 421,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:34:29.615547+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:34:41.651016+1000",
+    "flow_id": 933834166218641,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 56628,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000005,
+      "rev": 6,
+      "signature": "EXP05 HTTP SQL Injection Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/api/v1/users?id=1'%20OR%201=1%20--",
+      "http_user_agent": "Kali-Attacker-SQLi-Engine",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 404,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 421,
+      "bytes_toclient": 926,
+      "start": "2026-06-05T12:34:41.634769+1000"
+    }
+  }
+]

@@ -1,0 +1,392 @@
+[
+  {
+    "timestamp": "2026-06-05T12:51:25.385589+1000",
+    "flow_id": 1218558351478768,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 57388,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/",
+      "http_user_agent": "FuzzTest",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 200,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 357,
+      "bytes_toclient": 1414,
+      "start": "2026-06-05T12:51:25.364528+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:51:37.409142+1000",
+    "flow_id": 540331476645085,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 47718,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/",
+      "http_user_agent": "FuzzTest",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 200,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 357,
+      "bytes_toclient": 1414,
+      "start": "2026-06-05T12:51:37.390365+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:51:49.445172+1000",
+    "flow_id": 1751690496005033,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 34910,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/",
+      "http_user_agent": "FuzzTest",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 200,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 357,
+      "bytes_toclient": 1414,
+      "start": "2026-06-05T12:51:49.414633+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:52:01.479723+1000",
+    "flow_id": 72489280594981,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 34858,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/",
+      "http_user_agent": "FuzzTest",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 200,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 357,
+      "bytes_toclient": 1414,
+      "start": "2026-06-05T12:52:01.451621+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:52:13.517877+1000",
+    "flow_id": 2129671241951365,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 56530,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/",
+      "http_user_agent": "FuzzTest",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 200,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 357,
+      "bytes_toclient": 1414,
+      "start": "2026-06-05T12:52:13.485509+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:52:25.541365+1000",
+    "flow_id": 508505772122134,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 37552,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/",
+      "http_user_agent": "FuzzTest",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 200,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 357,
+      "bytes_toclient": 1414,
+      "start": "2026-06-05T12:52:25.516118+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:52:37.561582+1000",
+    "flow_id": 1264297610394383,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 48960,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/",
+      "http_user_agent": "FuzzTest",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 200,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 3,
+      "bytes_toserver": 357,
+      "bytes_toclient": 361,
+      "start": "2026-06-05T12:52:37.539407+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:52:49.586314+1000",
+    "flow_id": 1717921319590678,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 40598,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/",
+      "http_user_agent": "FuzzTest",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 200,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 357,
+      "bytes_toclient": 1414,
+      "start": "2026-06-05T12:52:49.563990+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:53:01.617149+1000",
+    "flow_id": 2038306553269773,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 46456,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/",
+      "http_user_agent": "FuzzTest",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 200,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 357,
+      "bytes_toclient": 1414,
+      "start": "2026-06-05T12:53:01.593421+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-05T12:53:13.637348+1000",
+    "flow_id": 674014487473598,
+    "in_iface": "eth1",
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 38734,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "allowed",
+      "gid": 1,
+      "signature_id": 1000009,
+      "rev": 4,
+      "signature": "EXP09 HTTP Fuzzing Test",
+      "category": "",
+      "severity": 3
+    },
+    "http": {
+      "hostname": "192.168.57.30",
+      "http_port": 5000,
+      "url": "/",
+      "http_user_agent": "FuzzTest",
+      "http_content_type": "text/html",
+      "http_method": "GET",
+      "protocol": "HTTP/1.1",
+      "status": 200,
+      "length": 0
+    },
+    "app_proto": "http",
+    "flow": {
+      "pkts_toserver": 4,
+      "pkts_toclient": 4,
+      "bytes_toserver": 357,
+      "bytes_toclient": 1414,
+      "start": "2026-06-05T12:53:13.617918+1000"
+    }
+  }
+]

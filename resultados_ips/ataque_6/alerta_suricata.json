@@ -1,0 +1,262 @@
+[
+  {
+    "timestamp": "2026-06-03T10:05:06.492284+1000",
+    "flow_id": 354476262323809,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 33122,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 60,
+      "pkts_toclient": 0,
+      "bytes_toserver": 3268,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:05:06.489057+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:05:20.524192+1000",
+    "flow_id": 2199789634648455,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 59728,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 11,
+      "pkts_toclient": 0,
+      "bytes_toserver": 720,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:05:20.522631+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:05:34.551170+1000",
+    "flow_id": 382576087687822,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 59800,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 252,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:05:34.549518+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:05:48.579235+1000",
+    "flow_id": 1103095507244706,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 34670,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 252,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:05:48.579234+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:06:02.612468+1000",
+    "flow_id": 2157312410799922,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 56058,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 252,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:06:02.610098+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:06:16.634982+1000",
+    "flow_id": 1580470386600543,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 44588,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 252,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:06:16.633439+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:06:30.656114+1000",
+    "flow_id": 988795692778225,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 47042,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 252,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:06:30.656113+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:06:44.681407+1000",
+    "flow_id": 2232124301402192,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 41598,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 252,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:06:44.680016+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:06:58.703326+1000",
+    "flow_id": 1860403472807602,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 39702,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 252,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:06:58.702130+1000"
+    }
+  },
+  {
+    "timestamp": "2026-06-03T10:07:12.731265+1000",
+    "flow_id": 616976081756803,
+    "event_type": "alert",
+    "src_ip": "192.168.56.30",
+    "src_port": 46248,
+    "dest_ip": "192.168.57.30",
+    "dest_port": 5000,
+    "proto": "TCP",
+    "alert": {
+      "action": "blocked",
+      "gid": 1,
+      "signature_id": 1000006,
+      "rev": 5,
+      "signature": "EXP06 HTTP XSS Reflected Pattern Attempt",
+      "category": "",
+      "severity": 3
+    },
+    "flow": {
+      "pkts_toserver": 2,
+      "pkts_toclient": 0,
+      "bytes_toserver": 252,
+      "bytes_toclient": 0,
+      "start": "2026-06-03T10:07:12.729731+1000"
+    }
+  }
+]

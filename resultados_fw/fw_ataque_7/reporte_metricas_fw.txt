@@ -1,0 +1,30 @@
+============================================================
+REPORTE ESTADISTICO TRADITIONAL FIREWALL (10 RUNS) - FW_ATAQUE_7
+============================================================
+Attack-Level Detection Rate (ALDR):  0.0%
+
+METRICAS ACADEMICAS AGREGADAS (Respuesta al Review):
+-> Request-Level Blocking Ratio (RLBR): 0.00%
+-> Packet Processing Forwarding Delay: 0.0004 segundos (0.40 ms)
+-> Peak CPU Utilized (Global Burst):   10.00%
+-> Peak Kernel-Space Overhead (CPU-Sys): 4.00%
+-> Peak Storage Writing Stalls (CPU-Wa): 1.00%
+-> Average Active CPU Load (Burst Window): 1.28%
+-> Fixed Memory RAM Allocation:        245.57 MB
+-> False Positive Rate (FPR):          0.00% (Trafico Benigno Afectado: 0/123)
+============================================================
+
+DETALLE ITERACION POR ITERACION FIREWALL TRADICIONAL:
+Run  Timestamp Kali           Firewall Perimeter Status     BOT (ms)    RLBR      Application-Layer State       
+------------------------------------------------------------------------------------------------------------------------
+1    2026-06-04 12:11:32.905  BLIND (L3/L4 LIMITATION)      N/A         0.0%      SUCCESS_ATTACK_EXECUTED (No Mitigated)
+2    2026-06-04 12:11:44.928  BLIND (L3/L4 LIMITATION)      N/A         0.0%      SUCCESS_ATTACK_EXECUTED (No Mitigated)
+3    2026-06-04 12:11:56.950  BLIND (L3/L4 LIMITATION)      N/A         0.0%      SUCCESS_ATTACK_EXECUTED (No Mitigated)
+4    2026-06-04 12:12:08.971  BLIND (L3/L4 LIMITATION)      N/A         0.0%      SUCCESS_ATTACK_EXECUTED (No Mitigated)
+5    2026-06-04 12:12:20.996  BLIND (L3/L4 LIMITATION)      N/A         0.0%      SUCCESS_ATTACK_EXECUTED (No Mitigated)
+6    2026-06-04 12:12:33.023  BLIND (L3/L4 LIMITATION)      N/A         0.0%      SUCCESS_ATTACK_EXECUTED (No Mitigated)
+7    2026-06-04 12:12:45.045  BLIND (L3/L4 LIMITATION)      N/A         0.0%      SUCCESS_ATTACK_EXECUTED (No Mitigated)
+8    2026-06-04 12:12:57.072  BLIND (L3/L4 LIMITATION)      N/A         0.0%      SUCCESS_ATTACK_EXECUTED (No Mitigated)
+9    2026-06-04 12:13:09.090  BLIND (L3/L4 LIMITATION)      N/A         0.0%      SUCCESS_ATTACK_EXECUTED (No Mitigated)
+10   2026-06-04 12:13:21.110  BLIND (L3/L4 LIMITATION)      N/A         0.0%      SUCCESS_ATTACK_EXECUTED (No Mitigated)
+============================================================
